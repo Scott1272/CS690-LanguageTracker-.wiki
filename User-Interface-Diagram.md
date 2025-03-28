@@ -39,6 +39,7 @@
      * Enter end or Continue
           * End:  go to main menu 
           * Continue: asks for next word 
+
 ![image](https://github.com/user-attachments/assets/4ba35a2c-fe87-4112-975e-34e1957fb2a6)
 
 ![image](https://github.com/user-attachments/assets/7db7d2b4-cb0c-4428-94aa-a421d935dc20)
