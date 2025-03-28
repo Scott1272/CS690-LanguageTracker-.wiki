@@ -5,15 +5,15 @@
 * • Git  :  Required for cloning the repository and managing code versions.
 * • xUnit  : The testing framework used to write and run unit tests for the project.
 
-### 1.	Setting Up the Project
-* Ensure you have the necessary tools and requirements installed:`
-* .NET SDK: Required for building, running, and testing the application1.`
-* Git: Required for cloning the repository and managing code versions2.`
+##  Setting Up the Project
+* Ensure you have the necessary tools and requirements installed:
+* .NET SDK: Required for building, running, and testing the application1.
+* Git: Required for cloning the repository and managing code versions2.
 * xUnit: `The testing framework used to write and run unit tests for the project3.
-###  2.	Cloning the Repository
-* Open your terminal or command prompt.``
-* Navigate to the directory where you want to clone the project.``
-* Use the following command to clone the repository:``
+##  Cloning the Repository
+* Open your terminal or command prompt.
+* Navigate to the directory where you want to clone the project.
+* Use the following command to clone the repository:
 * git clone `https://github.com/Scott1272/CS690-LanguageTracker-/releases/download/v1.0.0/LanguageTracker.zip
 
 ## Development Practices
@@ -45,10 +45,10 @@
 
 ### 6. Creating a Release for LanguageTracker
 * Build the Application To build the application, use the following command:
-* dotnet publish
+             `dotnet publish`
 * Create a Zip File After building the application, navigate to the output folder containing the compiled .dll and other necessary files. Zip this folder for distribution.
-* cd LanguageTracker/bin/Release/net8.0
-* zip -r LanguageTracker.zip *
+`cd LanguageTracker/bin/Release/net8.0`
+`zip -r LanguageTracker.zip`
 
 ### 7. Create a GitHub Release On GitHub, go to the Releases section of the repository.
 * Click Create a new release.
