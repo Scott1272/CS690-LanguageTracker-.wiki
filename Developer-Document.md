@@ -4,12 +4,14 @@
 * . NET SDK  : Required for building, running, and testing the application.
 * • Git  :  Required for cloning the repository and managing code versions.
 * • xUnit  : The testing framework used to write and run unit tests for the project.
+* Spectre.Console :  Used for table format and report Generator format 
 
 ##  Setting Up the Project
 * Ensure you have the necessary tools and requirements installed:
-* .NET SDK: Required for building, running, and testing the application1.
-* Git: Required for cloning the repository and managing code versions2.
-* xUnit: `The testing framework used to write and run unit tests for the project3.
+     * .NET SDK: Required for building, running, and testing the application.
+     * Git: Required for cloning the repository and managing code versions.
+     * xUnit: `The testing framework used to write and run unit tests for the project.
+
 ##  Cloning the Repository
 * Open your terminal or command prompt.
 * Navigate to the directory where you want to clone the project.
