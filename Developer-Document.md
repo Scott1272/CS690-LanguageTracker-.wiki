@@ -24,35 +24,23 @@
 * Use a naming convention like feature/<feature-name> or bugfix/<issue-id>.
 ### 2. Committing & Pushing
 * Commit your changes to your branch with a descriptive message explaining what has been changed:
-* Example commit message: Added functionality to add new transportation stops
-* Push your branch to the remote repository:
-* git push origin <branch-name>
+* Push your branch to the remote repository: git push origin <branch-name>
 ### 3. Creating Pull Requests
-* After testing your changes locally:
-* Go to GitHub and open a pull request from your branch to main.
-* Describe the changes made, any issues fixed, or features added in the pull request description.
-* Wait for the code review by another developer before proceeding to merge.
+* Test changes locally, then open a pull request from the branch to main on GitHub.
+* Describe changes, issues fixed, or features added, and wait for code review.
 ### 4. Merging a Pull Request After Review
-* Your pull request will need to be reviewed by one other person. Once it has been reviewed and feedback has been addressed, follow these steps to merge the request:
-* Ensure all checks have passed (e.g., tests, linters, etc.).
-* Address any review comments:
-* Push additional changes if needed based on feedback.
-### 5. When ready to merge:
-* Click the Merge pull request button in GitHub.
-* Choose the merge method:
-* Create a merge commit: Standard merge, keeps the commit history.
-* Squash and merge: Combines all commits into one commit, maintaining a cleaner history.
-* Rebase and merge: Rewrites the commit history to integrate the changes in a linear fashion.
-* After merging, delete the branch (if it's no longer needed) to keep the repository clean.
+* Ensure checks pass, address review comments, and push changes if needed.
+* Click the Merge pull request button, choose a merge method (create a merge commit, squash and merge, or rebase and merge), and delete the branch if unnecessary.
 
-### 6. Creating a Release for LanguageTracker
-* Build the Application To build the application, use the following command:
-             `dotnet publish`
-* Create a Zip File After building the application, navigate to the output folder containing the compiled .dll and other necessary files. Zip this folder for distribution.
-`cd LanguageTracker/bin/Release/net8.0`
-`zip -r LanguageTracker.zip`
 
-### 7. Create a GitHub Release On GitHub, go to the Releases section of the repository.
+### 5. Creating a Release for LanguageTracker
+* Build with dotnet publish.
+            `dotnet publish`
+* Navigate dotnet publish to:    
+            `cd LanguageTracker/bin/Release/net8.0`
+            `zip -r LanguageTracker.zip`
+
+### 6. Create a GitHub Release On GitHub, go to the Releases section of the repository.
 * Click Create a new release.
 * Attach the zip file to the release.
 * Tag the release with an appropriate version (e.g., v1.0.0).
