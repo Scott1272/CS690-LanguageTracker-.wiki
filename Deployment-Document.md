@@ -1,5 +1,3 @@
-# Deployment Document
-
 ## How to enjoy this product
 Step 1: Downloading
 * Please go to the latest release 
