@@ -35,3 +35,6 @@
 
 # Constraints
  * [Constraint: Dotnet version 8](https://github.com/Scott1272/CS690-FinalProject-/issues/9)
+
+# Future Enhancements 
+* [FR 3.05 User can Delete words form list or correct spelling in the vocabulary](https://github.com/Scott1272/CS690-LanguageTracker-/issues/34)
