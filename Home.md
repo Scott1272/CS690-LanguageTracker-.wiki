@@ -36,6 +36,6 @@
 # Constraints
  * [Constraint: Dotnet version 8](https://github.com/Scott1272/CS690-FinalProject-/issues/9)
 
-# Future Enhancements 
-* [FE1: Log-in: At log in the user can add a new user, select and existing user, or view a specific users vocabulary report](FE1: Log-in: At log in the user can add a new user, select and existing user, or view a specific users vocabulary report · Issue #39 · Scott1272/CS690-LanguageTracker-)
+# Future Enhancements (FE)
+* [FE1: Log-in: At log in the user can add a new user, select and existing user, or view a specific users vocabulary report](https://github.com/Scott1272/CS690-LanguageTracker-/issues/39)
 
