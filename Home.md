@@ -38,4 +38,11 @@
 
 # Future Enhancements (FE)
 * [FE1: Log-in: At log in the user can add a new user, select and existing user, or view a specific users vocabulary report](https://github.com/Scott1272/CS690-LanguageTracker-/issues/39)
-
+* [FE2: Updates to Vocabulary: User can Delete words form list or correct spelling in the vocabulary](https://github.com/Scott1272/CS690-LanguageTracker-/issues/38)
+* [FE3: Task Selection: Give user a third option to exit the system prior to entering a new word or updating existing word](https://github.com/Scott1272/CS690-LanguageTracker-/issues/37)
+* [FE4: Log in: User can add a new user to add to list of existing users](https://github.com/Scott1272/CS690-LanguageTracker-/issues/40)
+* [FE5: Update Vocabulary: When entering a new word user is able to identify where the learned the new word.](https://github.com/Scott1272/CS690-LanguageTracker-/issues/41)
+* [FE6: Enter Comprehension Score on Existing Vocabulary: User can select a word from existing vocabulary ](https://github.com/Scott1272/CS690-LanguageTracker-/issues/42)
+* [FE7: Enters Word: The user must receive a confirmation message indicating that the data, including words, comprehension scores, and dates, has been successfully stored](https://github.com/Scott1272/CS690-LanguageTracker-/issues/43)
+* [FE8: User Enters New Word : User enters an existing word that already exists in vocabulary. Allow user to move on with out entering a new comprehension level](https://github.com/Scott1272/CS690-LanguageTracker-/issues/44)
+* [FE9: Entering New Word: Allow system to spell check word in Spanish while entering new word](https://github.com/Scott1272/CS690-LanguageTracker-/issues/45)
