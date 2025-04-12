@@ -16,7 +16,7 @@
 * Open your terminal or command prompt.
 * Navigate to the directory where you want to clone the project.
 * Use the following command to clone the repository:
-* git clone `https://github.com/Scott1272/CS690-LanguageTracker-/releases/download/v1.0.0/LanguageTracker.zip
+* git clone `https://github.com/Scott1272/CS690-LanguageTracker-/releases/tag/v2.2.0
 
 ## Development Practices
 ### 1. Branching
