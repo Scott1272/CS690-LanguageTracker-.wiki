@@ -36,6 +36,9 @@
 # Constraints
  * [Constraint: Dotnet version 8](https://github.com/Scott1272/CS690-FinalProject-/issues/9)
 
+# Known Bugs
+* [KB: Known Bug: System Allows you to enter comp score without entering a word](https://github.com/Scott1272/CS690-LanguageTracker-/issues/47)
+
 # Future Enhancements (FE)
 * [FE1: Log-in: At log in the user can add a new user, select and existing user, or view a specific users vocabulary report](https://github.com/Scott1272/CS690-LanguageTracker-/issues/39)
 * [FE2: Updates to Vocabulary: User can Delete words form list or correct spelling in the vocabulary](https://github.com/Scott1272/CS690-LanguageTracker-/issues/38)
